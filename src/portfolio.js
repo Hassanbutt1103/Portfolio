@@ -4,7 +4,7 @@
 
 import emoji from "react-easy-emoji";
 import splashAnimation from "./assets/lottie/splashAnimation"; // Rename to your file name for custom animation
-
+import TailwindIcon from "./download.svg";
 // Splash Screen
 
 const splashScreen = {
@@ -20,8 +20,8 @@ const illustration = {
 };
 
 const greeting = {
-  username: "Saad Pasta",
-  title: "Hi all, I'm Saad",
+  username: "Butt poster",
+  title: "Hi all, I'm Hassan",
   subTitle: emoji(
     "A passionate Full Stack Software Developer 🚀 having an experience of building Web and Mobile applications with JavaScript / Reactjs / Nodejs / React Native and some other cool libraries and frameworks."
   ),
@@ -33,13 +33,13 @@ const greeting = {
 // Social Media Links
 
 const socialMediaLinks = {
-  github: "https://github.com/saadpasta",
-  linkedin: "https://www.linkedin.com/in/saadpasta/",
-  gmail: "saadpasta70@gmail.com",
-  gitlab: "https://gitlab.com/saadpasta",
-  facebook: "https://www.facebook.com/saad.pasta7",
-  medium: "https://medium.com/@saadpasta",
-  stackoverflow: "https://stackoverflow.com/users/10422806/saad-pasta",
+  github: "https://github.com/Hassanbutt1103",
+  linkedin: "www.linkedin.com/in/hassan-butt-a4a821241",
+  gmail: "1103butt@gmail.com",
+  gitlab: "https://gitlab.com/1103butt",
+  facebook: "https://www.facebook.com/profile.php?id=100069303097534",
+  medium: "https://medium.com/@1103butt",
+  stackoverflow: "https://stackoverflow.com/users/29645495/hassan-butt",
   // Instagram, Twitter and Kaggle are also supported in the links!
   // To customize icons and social links, tweak src/components/SocialMedia
   display: true // Set true to display this section, defaults to false
@@ -72,10 +72,10 @@ https://fontawesome.com/icons?d=gallery */
       skillName: "css3",
       fontAwesomeClassname: "fab fa-css3-alt"
     },
-    {
-      skillName: "sass",
-      fontAwesomeClassname: "fab fa-sass"
-    },
+   {
+  skillName: "tailwindcss",
+  icon: TailwindIcon
+},
     {
       skillName: "JavaScript",
       fontAwesomeClassname: "fab fa-js"
@@ -89,8 +89,8 @@ https://fontawesome.com/icons?d=gallery */
       fontAwesomeClassname: "fab fa-node"
     },
     {
-      skillName: "swift",
-      fontAwesomeClassname: "fab fa-swift"
+      skillName: "ReactNative",
+      fontAwesomeClassname: "fab fa-react"
     },
     {
       skillName: "npm",
@@ -126,24 +126,29 @@ const educationInfo = {
   display: true, // Set false to hide this section, defaults to true
   schools: [
     {
-      schoolName: "Harvard University",
-      logo: require("./assets/images/harvardLogo.png"),
-      subHeader: "Master of Science in Computer Science",
-      duration: "September 2017 - April 2019",
-      desc: "Participated in the research of XXX and published 3 papers.",
-      descBullets: [
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit"
-      ]
-    },
-    {
-      schoolName: "Stanford University",
-      logo: require("./assets/images/stanfordLogo.png"),
-      subHeader: "Bachelor of Science in Computer Science",
-      duration: "September 2013 - April 2017",
-      desc: "Ranked top 10% in the program. Took courses about Software Engineering, Web Security, Operating Systems, ...",
-      descBullets: ["Lorem ipsum dolor sit amet, consectetur adipiscing elit"]
-    }
+  schoolName: "NCBA&E University",
+  logo: require("./assets/images/OIP.webp"),
+  subHeader: "Bachelor of Science in Computer Science",
+  duration: "2024 - 2026",
+  desc: "I will complete my Bachelor’s degree in 2026.",
+  descBullets: [
+    "Studying core subjects of Computer Science including Algorithms, Databases, and AI Development.",
+    "Gaining practical experience through projects using React, Node.js, and other modern technologies."
+  ]
+},
+   {
+  schoolName: "NCBA&E University",
+  logo: require("./assets/images/OIP.webp"),
+  subHeader: "ADP in Computer Science",
+  duration: "2021 - 2023",
+  desc: "I completed my ADP in Computer Science from 2021 to 2024.",
+  descBullets: [
+    "Studied core Computer Science subjects including Software Engineering, Web Security, and Operating Systems.",
+    "Completed various projects and gained hands-on experience in software development."
+
+  ]
+}
+
   ]
 };
 
@@ -174,30 +179,37 @@ const workExperiences = {
   display: true, //Set it to true to show workExperiences Section
   experience: [
     {
-      role: "Software Engineer",
-      company: "Facebook",
-      companylogo: require("./assets/images/facebookLogo.png"),
-      date: "June 2018 – Present",
-      desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-      descBullets: [
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit"
-      ]
-    },
-    {
-      role: "Front-End Developer",
-      company: "Quora",
-      companylogo: require("./assets/images/quoraLogo.png"),
-      date: "May 2017 – May 2018",
-      desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
-    },
-    {
-      role: "Software Engineer Intern",
-      company: "Airbnb",
-      companylogo: require("./assets/images/airbnbLogo.png"),
-      date: "Jan 2015 – Sep 2015",
-      desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
-    }
+  role: "Bounty Hunter",
+  company: "Replit",
+  companylogo: require("./assets/images/OIP.png"),
+  date: "Jun 2025 – Jul 2025",
+  desc: "Worked as a bounty hunter on Replit and earned 400+ $ in two months.",
+  descBullets: [
+    "Completed multiple bounties and coding tasks efficiently.",
+    "Gained practical experience in full-stack development."
+  ]
+},
+{
+  role: "Full-Stack Developer",
+  company: "Upwork",
+  companylogo: require("./assets/images/1_Ygq1Pus2ILj7mSbA2QauZA.png"),
+  date: "Aug 2025 – Sep 2025",
+  desc: "Worked on Upwork as a front-end developer and earned 300+ $.",
+  descBullets: [
+    "Handled client projects and delivered quality work within deadlines."
+  ]
+},
+{
+  role: "Full-Stack Developer",
+  company: "Fiverr",
+  companylogo: require("./assets/images/1656739257fiverr-logo-transparent.png"),
+  date: "Oct 2025 – Oct 2025",
+  desc: "Worked for 1 month on Fiverr and earned 80$.",
+  descBullets: [
+    "Gained freelance experience and learned client communication skills."
+  ]
+}
+
   ]
 };
 
@@ -212,32 +224,32 @@ const openSource = {
 // Some big projects you have worked on
 
 const bigProjects = {
-  title: "Big Projects",
+  title: "Small Projects",
   subtitle: "SOME STARTUPS AND COMPANIES THAT I HELPED TO CREATE THEIR TECH",
   projects: [
     {
-      image: require("./assets/images/saayaHealthLogo.webp"),
-      projectName: "Saayahealth",
-      projectDesc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
-      footerLink: [
-        {
-          name: "Visit Website",
-          url: "http://saayahealth.com/"
-        }
-        //  you can add extra buttons here.
-      ]
-    },
+  image: require("./assets/images/66C6A21D-6F66-4AC6-9B9A-061F30038C89.png"),
+  projectName: "The TradeMarkEdge",
+  projectDesc: "This was a Fiverr client project where I built a website for their agency under the name 'The TradeMarkEdge'.",
+  footerLink: [
     {
-      image: require("./assets/images/nextuLogo.webp"),
-      projectName: "Nextu",
-      projectDesc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
-      footerLink: [
-        {
-          name: "Visit Website",
-          url: "http://nextu.se/"
-        }
-      ]
+      name: "Visit Website",
+      url: "http://thetrademarkedge.com/"
     }
+  ]
+},
+    {
+  image: require("./assets/images/470464612_1631690970759431_4013713585277944524_n.jpg"),
+  projectName: "Nextu",
+  projectDesc: "This was my own freelance company project which I started, but I haven't fully completed it yet.",
+  footerLink: [
+    {
+      name: "Visit Website",
+      url: "http://cntlcv.com"
+    }
+  ]
+}
+
   ],
   display: true // Set false to hide this section, defaults to true
 };
@@ -248,60 +260,41 @@ const bigProjects = {
 const achievementSection = {
   title: emoji("Achievements And Certifications 🏆 "),
   subtitle:
-    "Achievements, Certifications, Award Letters and Some Cool Stuff that I have done !",
+    "Some of my personal and freelance achievements in web development and projects.",
 
   achievementsCards: [
     {
-      title: "Google Code-In Finalist",
-      subtitle:
-        "First Pakistani to be selected as Google Code-in Finalist from 4000 students from 77 different countries.",
-      image: require("./assets/images/codeInLogo.webp"),
-      imageAlt: "Google Code-In Logo",
+      title: "Freelance Projects Completed",
+      subtitle: "Completed multiple freelance projects on Fiverr, Upwork, and Replit.",
+      image: require("./assets/images/sign-freelance-symbol-is-isolated-on-a-white-background-icon-color-editable-free-vector.jpg"), // Placeholder image
+      imageAlt: "Freelance Logo",
       footerLink: [
-        {
-          name: "Certification",
-          url: "https://drive.google.com/file/d/0B7kazrtMwm5dYkVvNjdNWjNybWJrbndFSHpNY2NFV1p4YmU0/view?usp=sharing"
-        },
-        {
-          name: "Award Letter",
-          url: "https://drive.google.com/file/d/0B7kazrtMwm5dekxBTW5hQkg2WXUyR3QzQmR0VERiLXlGRVdF/view?usp=sharing"
-        },
-        {
-          name: "Google Code-in Blog",
-          url: "https://opensource.googleblog.com/2019/01/google-code-in-2018-winners.html"
-        }
+        { name: "Fiverr Profile", url: "https://www.fiverr.com/s/8z8GaGV" },
+        { name: "Upwork Profile", url: "https://www.upwork.com/freelancers/~01a79053a5e6e5ffb6?mp_source=share" }
       ]
     },
     {
-      title: "Google Assistant Action",
-      subtitle:
-        "Developed a Google Assistant Action JavaScript Guru that is available on 2 Billion devices world wide.",
-      image: require("./assets/images/googleAssistantLogo.webp"),
-      imageAlt: "Google Assistant Action Logo",
+      title: "React & Node.js Projects",
+      subtitle: "Built several web apps using React, Node.js, Express, and MongoDB.",
+      image: require("./assets/images/react-with-nodejs.png"), // Placeholder image
+      imageAlt: "React Node Logo",
       footerLink: [
-        {
-          name: "View Google Assistant Action",
-          url: "https://assistant.google.com/services/a/uid/000000100ee688ee?hl=en"
-        }
+        { name: "View GitHub", url: "https://github.com/Hassanbutt1103" }
       ]
     },
-
     {
-      title: "PWA Web App Developer",
-      subtitle: "Completed Certifcation from SMIT for PWA Web App Development",
-      image: require("./assets/images/pwaLogo.webp"),
-      imageAlt: "PWA Logo",
+      title: "Personal Freelance Company",
+      subtitle: "Started my own freelance company 'Nextu' and created a few initial projects.",
+      image: require("./assets/images/470464612_1631690970759431_4013713585277944524_n.jpg"),
+      imageAlt: "Nextu Logo",
       footerLink: [
-        {name: "Certification", url: ""},
-        {
-          name: "Final Project",
-          url: "https://pakistan-olx-1.firebaseapp.com/"
-        }
+        { name: "Visit Website", url: "http://cntlcv.com" }
       ]
     }
   ],
-  display: true // Set false to hide this section, defaults to true
+  display: true
 };
+
 
 // Blogs Section
 
@@ -313,15 +306,15 @@ const blogSection = {
   blogs: [
     {
       url: "https://blog.usejournal.com/create-a-google-assistant-action-and-win-a-google-t-shirt-and-cloud-credits-4a8d86d76eae",
-      title: "Win a Google Assistant Tshirt and $200 in Google Cloud Credits",
+      title: "Behind Every Brand, There’s a Story — Let’s Design Yours.",
       description:
-        "Do you want to win $200 and Google Assistant Tshirt by creating a Google Assistant Action in less then 30 min?"
+        "There’s a story behind every successful business — and behind every great story is a design that makes people stop, notice, and remember."
     },
     {
       url: "https://medium.com/@saadpasta/why-react-is-the-best-5a97563f423e",
-      title: "Why REACT is The Best?",
+      title: "How To grow your business",
       description:
-        "React is a JavaScript library for building User Interface. It is maintained by Facebook and a community of individual developers and companies."
+        "To successfully run a business, you always need to hire a graphic designer who truly understands your brand and helps you stand out with attractive, impactful designs."
     }
   ],
   display: true // Set false to hide this section, defaults to true
@@ -339,8 +332,8 @@ const talkSection = {
     {
       title: "Build Actions For Google Assistant",
       subtitle: "Codelab at GDG DevFest Karachi 2019",
-      slides_url: "https://bit.ly/saadpasta-slides",
-      event_url: "https://www.facebook.com/events/2339906106275053/"
+      slides_url: "https://docs.google.com/document/d/1LUFPOoxWysoi7Odfs-b7_6yqZ80RL3wxsavMsQECJ2g/edit?tab=t.0",
+      event_url: "https://www.facebook.com/share/17aMjMb413/"
     }
   ],
   display: true // Set false to hide this section, defaults to true
@@ -356,7 +349,7 @@ const podcastSection = {
   podcast: [
     "https://anchor.fm/codevcast/embed/episodes/DevStory---Saad-Pasta-from-Karachi--Pakistan-e9givv/a-a15itvo"
   ],
-  display: true // Set false to hide this section, defaults to true
+  display: false // Set false to hide this section, defaults to true
 };
 
 // Resume Section
@@ -372,8 +365,8 @@ const contactInfo = {
   title: emoji("Contact Me ☎️"),
   subtitle:
     "Discuss a project or just want to say hi? My Inbox is open for all.",
-  number: "+92-0000000000",
-  email_address: "saadpasta70@gmail.com"
+  number: "+92-3124527067",
+  email_address: "1103butt@gmail.com"
 };
 
 // Twitter Section

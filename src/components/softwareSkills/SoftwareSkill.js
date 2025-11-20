@@ -1,6 +1,6 @@
 import React from "react";
 import "./SoftwareSkill.scss";
-import {skillsSection} from "../../portfolio";
+import { skillsSection } from "../../portfolio";
 
 export default function SoftwareSkill() {
   return (
@@ -10,13 +10,22 @@ export default function SoftwareSkill() {
           {skillsSection.softwareSkills.map((skills, i) => {
             return (
               <li
-                key={i}
-                className="software-skill-inline"
-                name={skills.skillName}
-              >
-                <i className={skills.fontAwesomeClassname}></i>
-                <p>{skills.skillName}</p>
-              </li>
+  key={i}
+  className="software-skill-inline"
+  name={skills.skillName}
+>
+  {skills.icon ? (
+    <img
+      src={skills.icon}
+      alt={skills.skillName}
+      style={{ width: "50px", height: "50px" }} // Tailwind icon bigger
+    />
+  ) : (
+    <i className={skills.fontAwesomeClassname}></i>
+  )}
+  <p>{skills.skillName}</p>
+</li>
+
             );
           })}
         </ul>
